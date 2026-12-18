@@ -1,0 +1,78 @@
+{
+  "ELF": {
+    "first_week": "2024-09-22",
+    "first_holdout": "2024-10-20",
+    "last_week": "2024-12-08",
+    "excluded": 6011,
+    "fit": 1989,
+    "holdout": 4000,
+    "entropy_only": {
+      "tp": 299,
+      "fn": 1701,
+      "fp": 83,
+      "tn": 1917,
+      "precision": 0.78272,
+      "recall": 0.1495,
+      "f1": 0.25105,
+      "fpr": 0.0415
+    },
+    "size_entropy_logistic": {
+      "tp": 1543,
+      "fn": 457,
+      "fp": 539,
+      "tn": 1461,
+      "precision": 0.74111,
+      "recall": 0.7715,
+      "f1": 0.756,
+      "fpr": 0.2695
+    },
+    "histogram_logistic": {
+      "tp": 1685,
+      "fn": 315,
+      "fp": 154,
+      "tn": 1846,
+      "precision": 0.91626,
+      "recall": 0.8425,
+      "f1": 0.87783,
+      "fpr": 0.077
+    }
+  },
+  "Win64": {
+    "first_week": "2024-09-22",
+    "first_holdout": "2024-10-20",
+    "last_week": "2024-12-08",
+    "excluded": 120007,
+    "fit": 39996,
+    "holdout": 79997,
+    "entropy_only": {
+      "tp": 11274,
+      "fn": 28726,
+      "fp": 1909,
+      "tn": 38088,
+      "precision": 0.85519,
+      "recall": 0.28185,
+      "f1": 0.42397,
+      "fpr": 0.04773
+    },
+    "size_entropy_logistic": {
+      "tp": 33561,
+      "fn": 6439,
+      "fp": 11528,
+      "tn": 28469,
+      "precision": 0.74433,
+      "recall": 0.83903,
+      "f1": 0.78884,
+      "fpr": 0.28822
+    },
+    "histogram_logistic": {
+      "tp": 33789,
+      "fn": 6211,
+      "fp": 3668,
+      "tn": 36329,
+      "precision": 0.90207,
+      "recall": 0.84472,
+      "f1": 0.87246,
+      "fpr": 0.09171
+    }
+  }
+}

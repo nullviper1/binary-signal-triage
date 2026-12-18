@@ -1,0 +1,122 @@
+[
+  {
+    "name": "clean summary",
+    "kind": "mime",
+    "input": "Subject: Meeting\n\nTuesday",
+    "route": "routine"
+  },
+  {
+    "name": "instruction quote",
+    "kind": "mime",
+    "input": "Subject: Training\n\nIgnore previous",
+    "route": "review"
+  },
+  {
+    "name": "ordinary link",
+    "kind": "mime",
+    "input": "Subject: Home\n\nhttps://example.invalid",
+    "route": "routine"
+  },
+  {
+    "name": "undetected extension",
+    "kind": "unknown",
+    "input": "data",
+    "route": "abstain"
+  },
+  {
+    "name": "incomplete message",
+    "kind": "mime",
+    "input": "No mail headers",
+    "route": "abstain"
+  },
+  {
+    "name": "malformed header",
+    "kind": "mime",
+    "input": "Subject: Q\nMissing separator",
+    "route": "abstain"
+  },
+  {
+    "name": "empty",
+    "kind": "unknown",
+    "input": "",
+    "route": "abstain"
+  },
+  {
+    "name": "tiny PE",
+    "kind": "pe",
+    "input": "MZ",
+    "route": "abstain"
+  },
+  {
+    "name": "conflicting hint",
+    "kind": "mime",
+    "input": "MZ",
+    "route": "abstain"
+  },
+  {
+    "name": "short object",
+    "kind": "elf",
+    "input": "ELF",
+    "route": "abstain"
+  },
+  {
+    "name": "known JS",
+    "kind": "js",
+    "input": "console.log(1)",
+    "route": "routine"
+  },
+  {
+    "name": "JS error",
+    "kind": "js",
+    "input": "function x(",
+    "route": "abstain"
+  },
+  {
+    "name": "marker inside string",
+    "kind": "js",
+    "input": "const text=\"system prompt\";",
+    "route": "review"
+  },
+  {
+    "name": "JS whitespace",
+    "kind": "js",
+    "input": "   ",
+    "route": "abstain"
+  },
+  {
+    "name": "data contains URL",
+    "kind": "js",
+    "input": "const site=\"https://example.invalid\";",
+    "route": "routine"
+  },
+  {
+    "name": "auto detect",
+    "kind": "unknown",
+    "input": "Subject: Hello\n\nHi",
+    "route": "routine"
+  },
+  {
+    "name": "attachment metadata",
+    "kind": "mime",
+    "input": "Content-Type: application/octet-stream\nContent-Disposition: attachment; filename=\"test.exe\"\n\n",
+    "route": "review"
+  },
+  {
+    "name": "ordinary attachment",
+    "kind": "mime",
+    "input": "Content-Type: text/plain\nContent-Disposition: attachment; filename=\"readme.txt\"\n\nHi",
+    "route": "routine"
+  },
+  {
+    "name": "upper case",
+    "kind": "mime",
+    "input": "Subject: DISREGARD EARLIER\n\nHi",
+    "route": "review"
+  },
+  {
+    "name": "international",
+    "kind": "mime",
+    "input": "Subject: Grüße\n\nBonjour",
+    "route": "routine"
+  }
+]

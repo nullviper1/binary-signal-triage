@@ -1,0 +1,10 @@
+**
+!README.md
+!pyproject.toml
+!requirements.txt
+!triage/
+!triage/*.py
+triage/__pycache__/
+!LICENSE
+!fixtures/
+!fixtures/example.mail
